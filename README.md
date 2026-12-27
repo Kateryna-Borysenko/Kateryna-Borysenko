@@ -7,7 +7,7 @@
 <img src="./assets/bg.jpg" width="100%">
 
 <p>I am a full-stack developer with a keen interest in AI from 🇺🇦, specializing in JavaScript, HTML, CSS, Node.js, MongoDB, and React. My focus is on developing outstanding, responsive websites tailored to the specific requirements of my clients. I am passionate about addressing challenges through creative solutions and teamwork. </p>
-<p>Feel free to visit my website for further information and to explore my <a href="https://portfolio-three-theta-90.vercel.app" target="_blank" style={{color:red}}>portfolio</a>.</p>
+<!-- <p>Feel free to visit my website for further information and to explore my <a href="https://portfolio-three-theta-90.vercel.app" target="_blank" style={{color:red}}>portfolio</a>.</p> -->
 
 <!--* 👩‍💻 I’m currently working for [Andersen People](https://people.andersenlab.com/) -->
 
@@ -17,13 +17,13 @@
 - 📚 I'm an avid learner.
 - 🏔 I enjoy traveling and exploring the beauty of nature.
 
-## ⚙️ GitHub Analytics
+<!-- ## ⚙️ GitHub Analytics
 
 <div align="center">
 
 <img alt="NirmalNaveen20 Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kateryna-Borysenko&langs_count=8&layout=compact&theme=react&bg_color=282a36&title_color=f40082&icon_color=ffd200&show_icons=true&border_color=ffd200&border_radius=10" height="192px" /></p>
 
-</div>
+</div> -->
 
 <!-- ## 🏆 Certificates
 
@@ -106,7 +106,7 @@
 
 </div> -->
 
-## 📎 Node JS projects
+<!-- ## 📎 Node JS projects
 
 <div align="center">
 
@@ -191,9 +191,9 @@
   <img align="center" style="margin:1rem 0.5rem" src="https://github-readme-stats.vercel.app/api/pin/?username=kateryna-borysenko&repo=web-studio&title_color=ffffff&text_color=c9cacc&icon_color=white&bg_color=1A2B34" />
 </a>
 
-</div>
+</div> -->
 
-## 📌 Team projects
+<!-- ## 📌 Team projects
 
 <div align="center">
 
@@ -209,4 +209,4 @@
   <img align="center" style="margin:1rem 0.5rem" src="https://github-readme-stats.vercel.app/api/pin/?username=Kateryna-Borysenko&repo=ice-cream&title_color=ffffff&text_color=c9cacc&icon_color=white&bg_color=1A2B34" />
 </a>
 
-</div>
+</div> -->
